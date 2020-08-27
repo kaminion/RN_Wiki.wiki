@@ -13,7 +13,9 @@ Emitted 'error' event on NodeWatcher instance at:
 ### 해결 방법
 
 iOS에서 발생한 에러이므로 
+
 brew update
+
 brew install watchman
 
 와치맨을 설치해주면 실행이 된다.
